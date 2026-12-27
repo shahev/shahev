@@ -4,8 +4,6 @@
 
 🧪 A/B-тесты • 📈 Воронки • 🤖 Прогноз оттока • 🧩 Сегментация
 
-![A/B Testing](https://img.shields.io/badge/A%2FB-Testing-7C3AED?style=flat-square) ![Funnel Analysis](https://img.shields.io/badge/Funnel-Analysis-0EA5E9?style=flat-square) ![Churn Prediction](https://img.shields.io/badge/Churn-Prediction-10B981?style=flat-square) ![Segmentation](https://img.shields.io/badge/Customer-Segmentation-F59E0B?style=flat-square)
-
 ## 🛠 Инструменты и библиотеки
 
 **Инструменты:** Python, SQL, Jupyter Notebook, DataLens, Google Таблицы.
