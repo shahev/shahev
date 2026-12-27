@@ -1,16 +1,21 @@
-## Hi there 👋
+# Привет, я Елизавета 👋
 
-<!--
-**shahev/shahev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+📊 Аналитик данных: исследую данные, проверяю гипотезы и превращаю результаты в понятные выводы.
 
-Here are some ideas to get you started:
+🧪 A/B-тесты • 📈 Воронки • 🤖 Прогноз оттока • 🧩 Сегментация
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![A/B Testing](https://img.shields.io/badge/A%2FB-Testing-7C3AED?style=flat-square) ![Funnel Analysis](https://img.shields.io/badge/Funnel-Analysis-0EA5E9?style=flat-square) ![Churn Prediction](https://img.shields.io/badge/Churn-Prediction-10B981?style=flat-square) ![Segmentation](https://img.shields.io/badge/Customer-Segmentation-F59E0B?style=flat-square)
+
+## 🚀 Проекты
+
+### 🧪 A/B-тест формы оплаты ЖКХ
+
+Анализ воронки и z-тест: доля завершивших оплату среди открывших форму выросла с 65,73% до 80,40%.
+
+[Открыть проект](https://github.com/shahev/projects/tree/main/ab_test_new_payment)
+
+### 🤖 Прогнозирование оттока клиентов фитнес-клуба
+
+Бинарная классификация и K-Means: модель выявила 83,5% ушедших клиентов на тестовой выборке.
+
+[Открыть проект](https://github.com/shahev/projects/tree/main/ml_churn)
