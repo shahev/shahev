@@ -8,7 +8,7 @@
 
 **Инструменты:** Python, SQL, Jupyter Notebook, DataLens, Google Таблицы.
 
-**Библиотеки:** pandas, Matplotlib, seaborn, SciPy, statsmodels, scikit-learn, phik, openpyxl.
+**Библиотеки:** pandas, Matplotlib, seaborn, SciPy, statsmodels, scikit-learn, phik.
 
 ## 🚀 Проекты
 
