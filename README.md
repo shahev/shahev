@@ -16,10 +16,10 @@
 
 Анализ воронки и z-тест: доля завершивших оплату среди открывших форму выросла с 65,73% до 80,40%.
 
-[Открыть проект](https://github.com/shahev/projects/tree/main/ab_test_new_payment)
+[Открыть проект](https://github.com/shahev/ab_test_new_payment)
 
 ### 📊 Анализ данных фитнес-клуба
 
 Исследовательский анализ данных и машинное обучение.
 
-[Открыть проект](https://github.com/shahev/projects/tree/main/ml_churn)
+[Открыть проект](https://github.com/shahev/ml_churn)
